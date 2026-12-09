@@ -1,4 +1,4 @@
-const errorHandler = (err, req, res, next) => {
+const errorHandler = (err, req, res, _next) => {
   console.error('[Error Handler]', err);
 
   let statusCode = res.statusCode === 200 ? 500 : res.statusCode;

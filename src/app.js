@@ -60,7 +60,7 @@ app.use('/api/reports', reportRoutes);
 app.use('/api/alerts', alertRoutes);
 
 // Manejo de rutas inexistentes (404)
-app.use((req, res, next) => {
+app.use((req, res, _next) => {
   res.status(404).json({
     success: false,
     message: `Ruta no encontrada: ${req.originalUrl}`,

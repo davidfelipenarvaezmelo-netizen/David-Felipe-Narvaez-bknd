@@ -4,7 +4,7 @@ const Report = require('../models/Report');
 const getReports = async (req, res, next) => {
   try {
     const { lat, lng, radiusKm, category, status } = req.query;
-    let query = {};
+    const query = {};
 
     if (category) {
       query.category = category;
